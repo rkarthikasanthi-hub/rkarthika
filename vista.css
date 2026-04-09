@@ -1,0 +1,130 @@
+#bigger{
+    width: 90vw;
+    height: 130vh;
+    background-color: #f0f0f0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: auto;
+    gap: 10px;
+
+
+}
+.small{
+    width: 320px;
+    height: 350px;
+    border: 5px solid #ffca01;
+    align-items: center;
+    text-align: center;
+    padding: 5px;
+    gap: 10px;
+    float: left;
+}
+.small{
+    width: 320px;
+    height: 350px;
+    border: 5px solid #ffca01;
+    align-items: center;
+    text-align: center;
+    padding: 5px;
+    gap: 10px;
+    float: left;
+
+}
+
+.small:hover{
+    border:5px solid #f0f0f0;
+    background-color:#ffca01
+   
+}
+#banner{
+    background-image: url("https://ik.imagekit.io/z3qqqvqczn/bg-pattern.png_updatedAt=1774709435855") ;
+    width: 90vw;
+    height: 60vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: auto;
+}
+#navigation{
+    width: auto;
+    height: auto;
+    
+    color: black;
+    display: flex;
+    align-items: center;
+    gap: 20px ;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: auto;
+    text-decoration: none;
+    
+}
+.text{
+    width: 90vw;
+    height:50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: auto;
+}
+a:link{
+    text-decoration: none;
+    color: black;
+}
+    
+.con{
+    width: 90vw;
+    height: 130vh;
+    
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: left;
+    margin: auto;
+    gap: 10px;
+
+}
+#form{
+    margin: 20px;
+    width: 50vw;
+    height:5vh;
+    background-color: #61ce70;
+    color: #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    float: left;
+
+}
+.id{
+    width: 70vw;
+    height: 20vh;
+    float: left;
+}
+#form2{
+    margin: 20px;
+    width: 30vw;
+    height:10vh;
+    background-color: #61ce70;
+    color: #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    gap: 10px;
+}
+
+
+
+.in{
+    margin: 10px;
+    background-color: #0083c2;
+    width: 30vw;
+    height: 10vh;
+    color: #fffffc;
+    display: flex;
+    justify-content: left;
+    float: left;
+}
